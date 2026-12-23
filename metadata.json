@@ -1,0 +1,8 @@
+{
+  "name": "PySQL Drill",
+  "description": "Personal dark-mode LeetCode practice workspace for Python and SQL with 100% client-side execution via Pyodide and sql.js, AI problem generation, and code reviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
